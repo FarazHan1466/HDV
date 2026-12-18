@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "4.0.0",
+  "exportedAt": "2026-12-18T13:06:57.596Z",
+  "source": "HAN DĪD Visuals — Project Asset Database & Vault",
+  "projects": [
+    {
+      "id": "proj_30x60",
+      "name": "30x60 ft Exterior House",
+      "isPublic": true,
+      "createdAt": "2026-12-18T13:02:10.473Z"
+    },
+    {
+      "id": "proj_gate",
+      "name": "Blender Gate Architecture",
+      "isPublic": true,
+      "createdAt": "2026-12-18T13:02:10.473Z"
+    }
+  ],
+  "assets": [
+    {
+      "id": "ast_1",
+      "title": "30x60 Dusk Elevation Final",
+      "originalName": "30x60_dusk_final.png",
+      "subFolder": "Final Renders",
+      "projectId": "proj_30x60",
+      "version": "Final",
+      "size": 18432000,
+      "mimeType": "image/png",
+      "tags": [
+        "exterior",
+        "dusk",
+        "4k"
+      ],
+      "notes": "Approved hero render for portfolio.",
+      "isPublic": true,
+      "previewUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22960%22%20height%3D%22540%22%20viewBox%3D%220%200%20960%20540%22%3E%0A%20%20%20%20%20%20%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141418%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230a0a0a%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%3Crect%20width%3D%22960%22%20height%3D%22540%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cg%20stroke%3D%22%23c9a96e%22%20stroke-opacity%3D%220.14%22%20stroke-width%3D%221%22%3E%3Cpath%20d%3D%22M0%20135%20H960%20M0%20270%20H960%20M0%20405%20H960%20M240%200%20V540%20M480%200%20V540%20M720%200%20V540%22%2F%3E%3C%2Fg%3E%0A%20%20%20%20%20%20%20%20%3Cpolygon%20points%3D%22210%2C380%20480%2C130%20750%2C380%22%20fill%3D%22none%22%20stroke%3D%22%23c9a96e%22%20stroke-width%3D%222.2%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Crect%20x%3D%22305%22%20y%3D%22255%22%20width%3D%22350%22%20height%3D%22125%22%20fill%3D%22%23c9a96e%22%20fill-opacity%3D%220.08%22%20stroke%3D%22%23f5f0e6%22%20stroke-opacity%3D%220.6%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Crect%20x%3D%22435%22%20y%3D%22305%22%20width%3D%2290%22%20height%3D%2275%22%20fill%3D%22none%22%20stroke%3D%22%23c9a96e%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22480%22%20y%3D%22445%22%20text-anchor%3D%22middle%22%20fill%3D%22%23f5f0e6%22%20font-family%3D%22Montserrat%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20letter-spacing%3D%224%22%3E30%C3%9760%20FT%20HOUSE%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22480%22%20y%3D%22476%22%20text-anchor%3D%22middle%22%20fill%3D%22%23c9a96e%22%20font-family%3D%22monospace%22%20font-size%3D%2213%22%20letter-spacing%3D%222%22%3EDUSK%20FINAL%20%E2%80%A2%204K%3C%2Ftext%3E%0A%20%20%20%20%20%20%3C%2Fsvg%3E",
+      "createdAt": "2026-12-18T13:02:10.473Z"
+    },
+    {
+      "id": "ast_3",
+      "title": "Main Gate Hero Render",
+      "originalName": "gate_hero_render.jpg",
+      "subFolder": "Final Renders",
+      "projectId": "proj_gate",
+      "version": "Final",
+      "size": 11200000,
+      "mimeType": "image/jpeg",
+      "tags": [
+        "gate",
+        "blender",
+        "render"
+      ],
+      "notes": "Public showcase render.",
+      "isPublic": true,
+      "previewUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22960%22%20height%3D%22540%22%20viewBox%3D%220%200%20960%20540%22%3E%0A%20%20%20%20%20%20%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232c3844%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23171c22%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%3Crect%20width%3D%22960%22%20height%3D%22540%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cg%20stroke%3D%22%23c9a96e%22%20stroke-opacity%3D%220.14%22%20stroke-width%3D%221%22%3E%3Cpath%20d%3D%22M0%20135%20H960%20M0%20270%20H960%20M0%20405%20H960%20M240%200%20V540%20M480%200%20V540%20M720%200%20V540%22%2F%3E%3C%2Fg%3E%0A%20%20%20%20%20%20%20%20%3Cpolygon%20points%3D%22210%2C380%20480%2C130%20750%2C380%22%20fill%3D%22none%22%20stroke%3D%22%23c9a96e%22%20stroke-width%3D%222.2%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Crect%20x%3D%22305%22%20y%3D%22255%22%20width%3D%22350%22%20height%3D%22125%22%20fill%3D%22%23c9a96e%22%20fill-opacity%3D%220.08%22%20stroke%3D%22%23f5f0e6%22%20stroke-opacity%3D%220.6%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Crect%20x%3D%22435%22%20y%3D%22305%22%20width%3D%2290%22%20height%3D%2275%22%20fill%3D%22none%22%20stroke%3D%22%23c9a96e%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22480%22%20y%3D%22445%22%20text-anchor%3D%22middle%22%20fill%3D%22%23f5f0e6%22%20font-family%3D%22Montserrat%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20letter-spacing%3D%224%22%3EGATE%20ARCHITECTURE%3C%2Ftext%3E%0A%20%20%20%20%20%20%20%20%3Ctext%20x%3D%22480%22%20y%3D%22476%22%20text-anchor%3D%22middle%22%20fill%3D%22%23c9a96e%22%20font-family%3D%22monospace%22%20font-size%3D%2213%22%20letter-spacing%3D%222%22%3EHERO%20RENDER%20%E2%80%A2%20BLENDER%3C%2Ftext%3E%0A%20%20%20%20%20%20%3C%2Fsvg%3E",
+      "createdAt": "2026-12-18T13:02:10.473Z"
+    }
+  ]
+}
