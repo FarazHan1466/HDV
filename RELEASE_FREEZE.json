@@ -1,0 +1,54 @@
+{
+  "project": "HDV · HAN DĪD Visuals Vault Studio",
+  "author": "Faraz Ahmed Han / HAN DĪD Visuals",
+  "schemaVersion": "HanDidVisualsVaultDB_v4",
+  "stores": [
+    "assets",
+    "shareLinks",
+    "meta",
+    "handleStore"
+  ],
+  "pillars": [
+    {
+      "id": "arch",
+      "label": "Architectural 3D & 2D",
+      "subFolders": [
+        "3d",
+        "2d"
+      ]
+    },
+    {
+      "id": "graphics",
+      "label": "Graphics Works",
+      "subFolders": [
+        "general"
+      ]
+    },
+    {
+      "id": "logo",
+      "label": "Brand Logos",
+      "subFolders": [
+        "identity"
+      ]
+    },
+    {
+      "id": "tutorials",
+      "label": "Tutorials",
+      "subFolders": [
+        "general"
+      ]
+    },
+    {
+      "id": "videos",
+      "label": "Videos",
+      "subFolders": [
+        "general"
+      ]
+    }
+  ],
+  "freeze": {
+    "locked": false,
+    "lockedAt": null
+  },
+  "exportedAt": "2026-12-19T06:20:31.100Z"
+}

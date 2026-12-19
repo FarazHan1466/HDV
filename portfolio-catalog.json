@@ -1,0 +1,666 @@
+{
+  "project": "HDV · HAN DĪD Visuals — Visual Creators",
+  "author": "Faraz Ahmed Han",
+  "publicGroups": [
+    {
+      "id": "arch-atelier-3660",
+      "pillar": "arch",
+      "subFolder": "3d",
+      "categoryLabel": "Architectural 3D & 2D",
+      "title": "Atelier 36×60 Facade Study",
+      "version": "Final",
+      "tags": [
+        "architecture",
+        "3d",
+        "elevation",
+        "autocad",
+        "2d"
+      ],
+      "notes": "Wide-plot exterior visualization paired with multi-level AutoCAD drafting sheets.",
+      "sizeBytes": 14100000,
+      "sha256": "arch3d2d003f84c2b91a0e77",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1arch_3d_3&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_3&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797650400698,
+      "plates": [
+        {
+          "id": "arch-atelier-3660-3d",
+          "kind": "3D Elevation",
+          "title": "Atelier 36×60 Facade Study — Exterior 3D",
+          "description": "Primary 3D architectural elevation study.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_3&sz=w1600"
+        },
+        {
+          "id": "arch-atelier-3660-cad-g",
+          "kind": "2D AutoCAD Plan",
+          "title": "Atelier 36×60 Facade Study — Ground AutoCAD Plan A",
+          "description": "2D AutoCAD ground floor plan with dimensioned zoning.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_g_3&sz=w1600"
+        },
+        {
+          "id": "arch-atelier-3660-cad-u",
+          "kind": "2D AutoCAD Plan",
+          "title": "Atelier 36×60 Facade Study — Upper AutoCAD Plan B",
+          "description": "2D AutoCAD first floor plan with terrace and suite layout.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_u_3&sz=w1600"
+        },
+        {
+          "id": "arch-atelier-3660-cad-e",
+          "kind": "2D AutoCAD Plan",
+          "title": "Atelier 36×60 Facade Study — Elevation AutoCAD Sheet",
+          "description": "Dimensioned section and facade drafting plate.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_e_3&sz=w1600"
+        }
+      ]
+    },
+    {
+      "id": "arch-blush-3060",
+      "pillar": "arch",
+      "subFolder": "3d",
+      "categoryLabel": "Architectural 3D & 2D",
+      "title": "Blush Canopy 30×60 Elevation",
+      "version": "Final",
+      "tags": [
+        "architecture",
+        "3d",
+        "elevation",
+        "autocad",
+        "2d"
+      ],
+      "notes": "Soft rose accents and botanical framing paired with dimensioned plans.",
+      "sizeBytes": 18350000,
+      "sha256": "arch3d2d008f84c2b91a0e77",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1arch_3d_8&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_8&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797632400698,
+      "plates": [
+        {
+          "id": "arch-blush-3060-3d",
+          "kind": "3D Elevation",
+          "title": "Blush Canopy 30×60 Elevation — Exterior 3D",
+          "description": "Primary 3D architectural elevation study.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_8&sz=w1600"
+        },
+        {
+          "id": "arch-blush-3060-cad-g",
+          "kind": "2D AutoCAD Plan",
+          "title": "Blush Canopy 30×60 Elevation — Ground AutoCAD Plan A",
+          "description": "2D AutoCAD ground floor plan with dimensioned zoning.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_g_8&sz=w1600"
+        },
+        {
+          "id": "arch-blush-3060-cad-u",
+          "kind": "2D AutoCAD Plan",
+          "title": "Blush Canopy 30×60 Elevation — Upper AutoCAD Plan B",
+          "description": "2D AutoCAD first floor plan with terrace and suite layout.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_u_8&sz=w1600"
+        },
+        {
+          "id": "arch-blush-3060-cad-e",
+          "kind": "2D AutoCAD Plan",
+          "title": "Blush Canopy 30×60 Elevation — Elevation AutoCAD Sheet",
+          "description": "Dimensioned section and facade drafting plate.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_e_8&sz=w1600"
+        }
+      ]
+    },
+    {
+      "id": "arch-courtyard-3060",
+      "pillar": "arch",
+      "subFolder": "3d",
+      "categoryLabel": "Architectural 3D & 2D",
+      "title": "Courtyard 30×60 Elevation",
+      "version": "Final",
+      "tags": [
+        "architecture",
+        "3d",
+        "elevation",
+        "autocad",
+        "2d"
+      ],
+      "notes": "Balanced frontage massing with dimensioned ground and upper AutoCAD layouts.",
+      "sizeBytes": 13250000,
+      "sha256": "arch3d2d002f84c2b91a0e77",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1arch_3d_2&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_2&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797654000698,
+      "plates": [
+        {
+          "id": "arch-courtyard-3060-3d",
+          "kind": "3D Elevation",
+          "title": "Courtyard 30×60 Elevation — Exterior 3D",
+          "description": "Primary 3D architectural elevation study.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_2&sz=w1600"
+        },
+        {
+          "id": "arch-courtyard-3060-cad-g",
+          "kind": "2D AutoCAD Plan",
+          "title": "Courtyard 30×60 Elevation — Ground AutoCAD Plan A",
+          "description": "2D AutoCAD ground floor plan with dimensioned zoning.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_g_2&sz=w1600"
+        },
+        {
+          "id": "arch-courtyard-3060-cad-u",
+          "kind": "2D AutoCAD Plan",
+          "title": "Courtyard 30×60 Elevation — Upper AutoCAD Plan B",
+          "description": "2D AutoCAD first floor plan with terrace and suite layout.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_u_2&sz=w1600"
+        },
+        {
+          "id": "arch-courtyard-3060-cad-e",
+          "kind": "2D AutoCAD Plan",
+          "title": "Courtyard 30×60 Elevation — Elevation AutoCAD Sheet",
+          "description": "Dimensioned section and facade drafting plate.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_e_2&sz=w1600"
+        }
+      ]
+    },
+    {
+      "id": "arch-louvered-3060",
+      "pillar": "arch",
+      "subFolder": "3d",
+      "categoryLabel": "Architectural 3D & 2D",
+      "title": "Louvered Horizon 30×60 House",
+      "version": "Final",
+      "tags": [
+        "architecture",
+        "3d",
+        "elevation",
+        "autocad",
+        "2d"
+      ],
+      "notes": "Horizontal and vertical louver screening with full 2D AutoCAD zoning.",
+      "sizeBytes": 17500000,
+      "sha256": "arch3d2d007f84c2b91a0e77",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1arch_3d_7&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_7&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797636000698,
+      "plates": [
+        {
+          "id": "arch-louvered-3060-3d",
+          "kind": "3D Elevation",
+          "title": "Louvered Horizon 30×60 House — Exterior 3D",
+          "description": "Primary 3D architectural elevation study.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_7&sz=w1600"
+        },
+        {
+          "id": "arch-louvered-3060-cad-g",
+          "kind": "2D AutoCAD Plan",
+          "title": "Louvered Horizon 30×60 House — Ground AutoCAD Plan A",
+          "description": "2D AutoCAD ground floor plan with dimensioned zoning.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_g_7&sz=w1600"
+        },
+        {
+          "id": "arch-louvered-3060-cad-u",
+          "kind": "2D AutoCAD Plan",
+          "title": "Louvered Horizon 30×60 House — Upper AutoCAD Plan B",
+          "description": "2D AutoCAD first floor plan with terrace and suite layout.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_u_7&sz=w1600"
+        },
+        {
+          "id": "arch-louvered-3060-cad-e",
+          "kind": "2D AutoCAD Plan",
+          "title": "Louvered Horizon 30×60 House — Elevation AutoCAD Sheet",
+          "description": "Dimensioned section and facade drafting plate.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_e_7&sz=w1600"
+        }
+      ]
+    },
+    {
+      "id": "arch-monolith-3045",
+      "pillar": "arch",
+      "subFolder": "3d",
+      "categoryLabel": "Architectural 3D & 2D",
+      "title": "Monolith 30×45 Residence",
+      "version": "Final",
+      "tags": [
+        "architecture",
+        "3d",
+        "elevation",
+        "autocad",
+        "2d"
+      ],
+      "notes": "Compact two-story residential elevation paired with ground, upper, and sheet AutoCAD plans.",
+      "sizeBytes": 12400000,
+      "sha256": "arch3d2d001f84c2b91a0e77",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1arch_3d_1&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_1&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797657600698,
+      "plates": [
+        {
+          "id": "arch-monolith-3045-3d",
+          "kind": "3D Elevation",
+          "title": "Monolith 30×45 Residence — Exterior 3D",
+          "description": "Primary 3D architectural elevation study.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_1&sz=w1600"
+        },
+        {
+          "id": "arch-monolith-3045-cad-g",
+          "kind": "2D AutoCAD Plan",
+          "title": "Monolith 30×45 Residence — Ground AutoCAD Plan A",
+          "description": "2D AutoCAD ground floor plan with dimensioned zoning.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_g_1&sz=w1600"
+        },
+        {
+          "id": "arch-monolith-3045-cad-u",
+          "kind": "2D AutoCAD Plan",
+          "title": "Monolith 30×45 Residence — Upper AutoCAD Plan B",
+          "description": "2D AutoCAD first floor plan with terrace and suite layout.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_u_1&sz=w1600"
+        },
+        {
+          "id": "arch-monolith-3045-cad-e",
+          "kind": "2D AutoCAD Plan",
+          "title": "Monolith 30×45 Residence — Elevation AutoCAD Sheet",
+          "description": "Dimensioned section and facade drafting plate.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_e_1&sz=w1600"
+        }
+      ]
+    },
+    {
+      "id": "arch-nocturne-3060",
+      "pillar": "arch",
+      "subFolder": "3d",
+      "categoryLabel": "Architectural 3D & 2D",
+      "title": "Nocturne 30×60 Exterior",
+      "version": "Final",
+      "tags": [
+        "architecture",
+        "3d",
+        "elevation",
+        "autocad",
+        "2d"
+      ],
+      "notes": "Evening architectural study with warm cove lighting and dimensioned plans.",
+      "sizeBytes": 14950000,
+      "sha256": "arch3d2d004f84c2b91a0e77",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1arch_3d_4&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_4&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797646800698,
+      "plates": [
+        {
+          "id": "arch-nocturne-3060-3d",
+          "kind": "3D Elevation",
+          "title": "Nocturne 30×60 Exterior — Exterior 3D",
+          "description": "Primary 3D architectural elevation study.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_4&sz=w1600"
+        },
+        {
+          "id": "arch-nocturne-3060-cad-g",
+          "kind": "2D AutoCAD Plan",
+          "title": "Nocturne 30×60 Exterior — Ground AutoCAD Plan A",
+          "description": "2D AutoCAD ground floor plan with dimensioned zoning.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_g_4&sz=w1600"
+        },
+        {
+          "id": "arch-nocturne-3060-cad-u",
+          "kind": "2D AutoCAD Plan",
+          "title": "Nocturne 30×60 Exterior — Upper AutoCAD Plan B",
+          "description": "2D AutoCAD first floor plan with terrace and suite layout.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_u_4&sz=w1600"
+        },
+        {
+          "id": "arch-nocturne-3060-cad-e",
+          "kind": "2D AutoCAD Plan",
+          "title": "Nocturne 30×60 Exterior — Elevation AutoCAD Sheet",
+          "description": "Dimensioned section and facade drafting plate.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_e_4&sz=w1600"
+        }
+      ]
+    },
+    {
+      "id": "arch-terracotta-3660",
+      "pillar": "arch",
+      "subFolder": "3d",
+      "categoryLabel": "Architectural 3D & 2D",
+      "title": "Terracotta Fin 36×60 Elevation",
+      "version": "Final",
+      "tags": [
+        "architecture",
+        "3d",
+        "elevation",
+        "autocad",
+        "2d"
+      ],
+      "notes": "Warm ochre fin rhythm paired with ground, upper, and elevation AutoCAD plates.",
+      "sizeBytes": 16650000,
+      "sha256": "arch3d2d006f84c2b91a0e77",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1arch_3d_6&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_6&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797639600698,
+      "plates": [
+        {
+          "id": "arch-terracotta-3660-3d",
+          "kind": "3D Elevation",
+          "title": "Terracotta Fin 36×60 Elevation — Exterior 3D",
+          "description": "Primary 3D architectural elevation study.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_6&sz=w1600"
+        },
+        {
+          "id": "arch-terracotta-3660-cad-g",
+          "kind": "2D AutoCAD Plan",
+          "title": "Terracotta Fin 36×60 Elevation — Ground AutoCAD Plan A",
+          "description": "2D AutoCAD ground floor plan with dimensioned zoning.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_g_6&sz=w1600"
+        },
+        {
+          "id": "arch-terracotta-3660-cad-u",
+          "kind": "2D AutoCAD Plan",
+          "title": "Terracotta Fin 36×60 Elevation — Upper AutoCAD Plan B",
+          "description": "2D AutoCAD first floor plan with terrace and suite layout.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_u_6&sz=w1600"
+        },
+        {
+          "id": "arch-terracotta-3660-cad-e",
+          "kind": "2D AutoCAD Plan",
+          "title": "Terracotta Fin 36×60 Elevation — Elevation AutoCAD Sheet",
+          "description": "Dimensioned section and facade drafting plate.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_e_6&sz=w1600"
+        }
+      ]
+    },
+    {
+      "id": "arch-verdant-3060",
+      "pillar": "arch",
+      "subFolder": "3d",
+      "categoryLabel": "Architectural 3D & 2D",
+      "title": "Verdant Fin 30×60 Residence",
+      "version": "Final",
+      "tags": [
+        "architecture",
+        "3d",
+        "elevation",
+        "autocad",
+        "2d"
+      ],
+      "notes": "Vertical architectural fins and planter elevations paired with 2D floor plans.",
+      "sizeBytes": 15800000,
+      "sha256": "arch3d2d005f84c2b91a0e77",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1arch_3d_5&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_5&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797643200698,
+      "plates": [
+        {
+          "id": "arch-verdant-3060-3d",
+          "kind": "3D Elevation",
+          "title": "Verdant Fin 30×60 Residence — Exterior 3D",
+          "description": "Primary 3D architectural elevation study.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_3d_5&sz=w1600"
+        },
+        {
+          "id": "arch-verdant-3060-cad-g",
+          "kind": "2D AutoCAD Plan",
+          "title": "Verdant Fin 30×60 Residence — Ground AutoCAD Plan A",
+          "description": "2D AutoCAD ground floor plan with dimensioned zoning.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_g_5&sz=w1600"
+        },
+        {
+          "id": "arch-verdant-3060-cad-u",
+          "kind": "2D AutoCAD Plan",
+          "title": "Verdant Fin 30×60 Residence — Upper AutoCAD Plan B",
+          "description": "2D AutoCAD first floor plan with terrace and suite layout.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_u_5&sz=w1600"
+        },
+        {
+          "id": "arch-verdant-3060-cad-e",
+          "kind": "2D AutoCAD Plan",
+          "title": "Verdant Fin 30×60 Residence — Elevation AutoCAD Sheet",
+          "description": "Dimensioned section and facade drafting plate.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1arch_cad_e_5&sz=w1600"
+        }
+      ]
+    },
+    {
+      "id": "brand-logo-group",
+      "pillar": "logo",
+      "subFolder": "identity",
+      "categoryLabel": "Brand Logos",
+      "title": "HDV · HAN DĪD Visuals Mark",
+      "version": "Final",
+      "tags": [
+        "logo",
+        "brand",
+        "identity",
+        "hdv"
+      ],
+      "notes": "Primary monogram and identity mark for HAN DĪD Visuals across dark editorial surfaces.",
+      "sizeBytes": 1240000,
+      "sha256": "13jema00brandlogo1466hdv",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=13JEMAptdEXBGHM4Zwt_w1uZNF6MemYHZ&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=13JEMAptdEXBGHM4Zwt_w1uZNF6MemYHZ&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797661100698,
+      "plates": [
+        {
+          "id": "logo-plate-1",
+          "kind": "Brand Mark",
+          "title": "HDV Primary Emblem",
+          "description": "Gold-on-obsidian brand mark calibrated for headers, favicons, and title cards.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=13JEMAptdEXBGHM4Zwt_w1uZNF6MemYHZ&sz=w1600"
+        }
+      ]
+    },
+    {
+      "id": "mockups-group",
+      "pillar": "graphics",
+      "subFolder": "general",
+      "categoryLabel": "Mockups",
+      "title": "Device & Editorial Mockup Archive",
+      "version": "Final",
+      "tags": [
+        "mockups",
+        "devices",
+        "social",
+        "print"
+      ],
+      "notes": "Image-only presentation mockups (excluding heavy raw PSDs) for laptops, tablets, desktops, and social frames.",
+      "sizeBytes": 8950000,
+      "sha256": "mockups00archive1466hdv",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1mock_laptop_modern&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=1mock_laptop_modern&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797660900698,
+      "plates": [
+        {
+          "id": "mk-1",
+          "kind": "Mockup",
+          "title": "Modern Laptop Presentation",
+          "description": "Minimalist widescreen laptop display study.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1mock_laptop_modern&sz=w1600"
+        },
+        {
+          "id": "mk-2",
+          "kind": "Mockup",
+          "title": "iPad Pro Studio Frame",
+          "description": "Tablet interface showcase with crisp shadows.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1mock_ipad_pro&sz=w1600"
+        },
+        {
+          "id": "mk-3",
+          "kind": "Mockup",
+          "title": "Tablet In-Hand View",
+          "description": "Contextual handheld tablet presentation.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1mock_tablet_hand&sz=w1600"
+        },
+        {
+          "id": "mk-4",
+          "kind": "Mockup",
+          "title": "iMac Desktop Screen",
+          "description": "Desktop web layout framing.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1mock_imac_screen&sz=w1600"
+        },
+        {
+          "id": "mk-5",
+          "kind": "Mockup",
+          "title": "Minimal Notebook Study",
+          "description": "Stationery and identity print mockup.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1mock_notebook_clean&sz=w1600"
+        },
+        {
+          "id": "mk-6",
+          "kind": "Mockup",
+          "title": "Instagram Feed Frame",
+          "description": "Social grid presentation plate.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1mock_ig_post&sz=w1600"
+        },
+        {
+          "id": "mk-7",
+          "kind": "Mockup",
+          "title": "Facebook Campaign Frame",
+          "description": "Social banner placement study.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1mock_fb_post&sz=w1600"
+        },
+        {
+          "id": "mk-8",
+          "kind": "Mockup",
+          "title": "Multi-Device Suite",
+          "description": "Cross-screen responsive hardware lineup.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1mock_devices_suite&sz=w1600"
+        }
+      ]
+    },
+    {
+      "id": "posters-banners-group",
+      "pillar": "graphics",
+      "subFolder": "general",
+      "categoryLabel": "Posters & Banners",
+      "title": "Campaign Posters & Editorial Series",
+      "version": "Final",
+      "tags": [
+        "posters",
+        "banners",
+        "furniture",
+        "editorial"
+      ],
+      "notes": "Unified poster and banner archive including the Furniture Editorial Poster Series, automotive, hospitality, and tech plates.",
+      "sizeBytes": 9800000,
+      "sha256": "posters00banners1466hdv",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1poster_furniture_series&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=1poster_furniture_series&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797660800698,
+      "plates": [
+        {
+          "id": "po-1",
+          "kind": "Editorial Poster",
+          "title": "Furniture Editorial Poster Series",
+          "description": "Sculptural seating silhouettes framed with disciplined negative space.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1poster_furniture_series&sz=w1600"
+        },
+        {
+          "id": "po-2",
+          "kind": "Campaign Poster",
+          "title": "Lounge Sofa Feature Plate",
+          "description": "Warm interior campaign poster composition.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1poster_sofa_feature&sz=w1600"
+        },
+        {
+          "id": "po-3",
+          "kind": "Campaign Poster",
+          "title": "Sports Coupe Poster",
+          "description": "Dynamic automotive framing and headline lockup.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1poster_sports_car&sz=w1600"
+        },
+        {
+          "id": "po-4",
+          "kind": "Campaign Poster",
+          "title": "Smart Watch Launch Plate",
+          "description": "Wearable hardware campaign visual.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1poster_smart_watch&sz=w1600"
+        },
+        {
+          "id": "po-5",
+          "kind": "Campaign Poster",
+          "title": "Studio Headphone Poster",
+          "description": "Acoustic product poster layout.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1poster_headphone&sz=w1600"
+        },
+        {
+          "id": "po-6",
+          "kind": "Campaign Poster",
+          "title": "Roastery Coffee Poster",
+          "description": "Hospitality branding and print poster.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1poster_coffee&sz=w1600"
+        },
+        {
+          "id": "po-7",
+          "kind": "Campaign Poster",
+          "title": "Real Estate Showcase Banner",
+          "description": "Property marketing poster layout.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1poster_real_estate&sz=w1600"
+        }
+      ]
+    },
+    {
+      "id": "ui-works-group",
+      "pillar": "graphics",
+      "subFolder": "general",
+      "categoryLabel": "UI Works",
+      "title": "Interactive Interface & Landing Suite",
+      "version": "Final",
+      "tags": [
+        "ui",
+        "ux",
+        "landing",
+        "web"
+      ],
+      "notes": "Consolidated UI screens and responsive landing layouts across gaming, hardware, and hospitality.",
+      "sizeBytes": 6420000,
+      "sha256": "uiworks00suite1466hdv",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ui_gaming_console&sz=w1200",
+      "mediaUrl": "https://drive.google.com/thumbnail?id=1ui_gaming_console&sz=w1600",
+      "isPublic": true,
+      "deletedAt": null,
+      "createdAt": 1797661000698,
+      "plates": [
+        {
+          "id": "ui-1",
+          "kind": "UI Plate",
+          "title": "Gaming Console Interface",
+          "description": "Dark-mode hardware storefront and telemetry overview.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1ui_gaming_console&sz=w1600"
+        },
+        {
+          "id": "ui-2",
+          "kind": "UI Plate",
+          "title": "Motorola Flagship Landing",
+          "description": "Product showcase layout with typographic contrast.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1ui_motorola_landing&sz=w1600"
+        },
+        {
+          "id": "ui-3",
+          "kind": "UI Plate",
+          "title": "Artisanal Pizza Landing Page",
+          "description": "Editorial menu hierarchy and ordering flow.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1ui_pizza_landing&sz=w1600"
+        },
+        {
+          "id": "ui-4",
+          "kind": "UI Plate",
+          "title": "Footwear Campaign Concept",
+          "description": "High-contrast merchandising screen study.",
+          "mediaUrl": "https://drive.google.com/thumbnail?id=1ui_nike_shoes&sz=w1600"
+        }
+      ]
+    }
+  ]
+}
